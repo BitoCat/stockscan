@@ -4,7 +4,7 @@
   "note": "概念股清單由 BitoCat 維護。code 只放四碼股號，後端會自動嘗試 .TW 再 fallback .TWO",
   "concepts": [
     {
-      "id": "satellite",
+      "id": "SpaceX",
       "name": "SpaceX概念股",
       "category": "電子供應鏈",
       "stocks": [
