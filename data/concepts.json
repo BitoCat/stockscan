@@ -4,7 +4,7 @@
   "note": "概念股清單由 BitoCat 維護。code 只放四碼股號，後端會自動嘗試 .TW 再 fallback .TWO",
   "concepts": [
     {
-      "id": "glass",
+      "id": "satellite",
       "name": "SpaceX概念股",
       "category": "電子供應鏈",
       "stocks": [
@@ -19,7 +19,7 @@
       ]
     }, 
     {
-      "id": "glass",
+      "id": "satellite",
       "name": "低軌衛星概念股(不含SpaceX)",
       "category": "電子供應鏈",
       "stocks": [        
@@ -37,6 +37,9 @@
         { "code": "5457", "name": "宣德" },
         { "code": "4533", "name": "協易機" },
         { "code": "3178", "name": "公準" }
+        { "code": "2314", "name": "台揚" },
+        { "code": "2312", "name": "金寶" },
+        { "code": "5388", "name": "中磊" }
       ]
     },    
     {
@@ -313,20 +316,6 @@
         { "code": "3023", "name": "信邦" },
         { "code": "1590", "name": "亞德客-KY" },
         { "code": "1536", "name": "和大" }
-      ]
-    },
-    {
-      "id": "satellite",
-      "name": "低軌衛星概念股",
-      "category": "新興題材",
-      "stocks": [
-        { "code": "3491", "name": "昇達科" },
-        { "code": "2314", "name": "台揚" },
-        { "code": "6285", "name": "啟碁" },
-        { "code": "6271", "name": "同欣電" },
-        { "code": "2312", "name": "金寶" },
-        { "code": "3105", "name": "穩懋" },
-        { "code": "5388", "name": "中磊" }
       ]
     },
     {
