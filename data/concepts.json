@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-06-11",
+  "updated": "2026-12-31",
   "note": "概念股清單由 BitoCat 維護。code 只放四碼股號，後端會自動嘗試 .TW 再 fallback .TWO",
   "concepts": [
     {
@@ -17,12 +17,12 @@
         { "code": "1582", "name": "信錦" },
         { "code": "5243", "name": "乙盛-KY" }
       ]
-    }, 
+    },
     {
       "id": "Security",
       "name": "資安概念股",
       "category": "電子供應鏈",
-      "stocks": [        
+      "stocks": [
         { "code": "7765", "name": "中華資安" },
         { "code": "6690", "name": "宏碁資訊" },
         { "code": "7974", "name": "數聯資安" },
@@ -42,12 +42,12 @@
         { "code": "2453", "name": "零群" },
         { "code": "6416", "name": "瑞祺電通" }
       ]
-    },  
+    },
     {
       "id": "leo_satellite",
       "name": "低軌衛星概念股(不含SpaceX)",
       "category": "電子供應鏈",
-      "stocks": [        
+      "stocks": [
         { "code": "6271", "name": "同欣電" },
         { "code": "8086", "name": "宏捷科" },
         { "code": "3042", "name": "晶技" },
@@ -66,7 +66,7 @@
         { "code": "2312", "name": "金寶" },
         { "code": "5388", "name": "中磊" }
       ]
-    },    
+    },
     {
       "id": "glass",
       "name": "玻璃基板概念股",
@@ -154,7 +154,7 @@
         { "code": "1303", "name": "南亞" }
       ]
     },
-     {
+    {
       "id": "Sic/Cowas",
       "name": "碳化矽概念股",
       "category": "AI與半導體",
@@ -167,8 +167,8 @@
         { "code": "3317", "name": "尼克森" },
         { "code": "6435", "name": "大中" }
       ]
-    },    
-     {
+    },
+    {
       "id": "asic",
       "name": "ASIC概念股",
       "category": "AI與半導體",
@@ -183,9 +183,9 @@
         { "code": "6695", "name": "芯鼎" },
         { "code": "2363", "name": "矽統" },
         { "code": "8054", "name": "安國" },
-        { "code": "2388", "name": "威盛" } 
+        { "code": "2388", "name": "威盛" }
       ]
-    }, 
+    },
     {
       "id": "ai_server",
       "name": "AI伺服器概念股",
@@ -284,7 +284,7 @@
         { "code": "8091", "name": "翔名" }
       ]
     },
-        {
+    {
       "id": "ai_software",
       "name": "AI軟體概念股",
       "category": "AI雲端/軟體",
@@ -292,7 +292,7 @@
         { "code": "6925", "name": "意藍" },
         { "code": "5202", "name": "力新" }
       ]
-    },    
+    },
     {
       "id": "adv_pkg",
       "name": "先進封裝概念股",
@@ -464,6 +464,44 @@
         { "code": "2885", "name": "元大金" },
         { "code": "2892", "name": "第一金" },
         { "code": "5880", "name": "合庫金" }
+      ]
+    },
+    {
+      "id": "api_generic",
+      "name": "原料藥／學名藥（藥物韌性）",
+      "category": "生技醫療",
+      "stocks": [
+        { "code": "4105", "name": "東洋" },
+        { "code": "4123", "name": "晟德" },
+        { "code": "4746", "name": "台耀" },
+        { "code": "1720", "name": "生達" },
+        { "code": "4114", "name": "健喬" }
+      ]
+    },
+    {
+      "id": "cdmo_bio",
+      "name": "CDMO／生物藥",
+      "category": "生技醫療",
+      "stocks": [
+        { "code": "1795", "name": "美時" },
+        { "code": "6472", "name": "保瑞" },
+        { "code": "6547", "name": "高端疫苗" },
+        { "code": "6589", "name": "台康生技" }
+      ]
+    },
+    {
+      "id": "new_drug",
+      "name": "新藥研發",
+      "category": "生技醫療",
+      "stocks": [
+        { "code": "6446", "name": "藥華藥" },
+        { "code": "4174", "name": "浩鼎" },
+        { "code": "4147", "name": "中裕" },
+        { "code": "4743", "name": "合一" },
+        { "code": "6550", "name": "北極星藥業-KY" },
+        { "code": "4162", "name": "智擎" },
+        { "code": "4128", "name": "中天" },
+        { "code": "6535", "name": "順藥" }
       ]
     }
   ]
