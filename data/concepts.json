@@ -20,6 +20,31 @@
     }, 
     {
       "id": "leo_satellite",
+      "name": "資安概念股",
+      "category": "電子供應鏈",
+      "stocks": [        
+        { "code": "7765", "name": "中華資安" },
+        { "code": "6690", "name": "宏碁資訊" },
+        { "code": "7974", "name": "數聯資安" },
+        { "code": "3029", "name": "零壹" },
+        { "code": "6112", "name": "邁達特" },
+        { "code": "7714", "name": "創泓科技" },
+        { "code": "6214", "name": "精誠" },
+        { "code": "6689", "name": "伊雲谷" },
+        { "code": "2468", "name": "華經" },
+        { "code": "8099", "name": "大世科" },
+        { "code": "6148", "name": "驊宏資" },
+        { "code": "6865", "name": "偉康科技" },
+        { "code": "6938", "name": "藍星資訊" },
+        { "code": "2468", "name": "華經" },
+        { "code": "6140", "name": "訊達" },
+        { "code": "6752", "name": "叡揚" },
+        { "code": "2453", "name": "零群" }
+        { "code": "6416", "name": "瑞祺電通" }
+      ]
+    },  
+    {
+      "id": "leo_satellite",
       "name": "低軌衛星概念股(不含SpaceX)",
       "category": "電子供應鏈",
       "stocks": [        
