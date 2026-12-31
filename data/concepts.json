@@ -21,7 +21,7 @@
     {
       "id": "Security",
       "name": "資安概念股",
-      "category": "電子供應鏈",
+      "category": "AI雲端/軟體",
       "stocks": [
         { "code": "7765", "name": "中華資安" },
         { "code": "6690", "name": "宏碁資訊" },
